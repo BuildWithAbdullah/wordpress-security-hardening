@@ -1,4 +1,24 @@
+<p align="center">
+  <img src=".github/assets/banner.png" alt="WordPress Security Hardening: must-use plugins and a live security header check" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/BuildWithAbdullah/wordpress-security-hardening/actions/workflows/verify.yml"><img src="https://github.com/BuildWithAbdullah/wordpress-security-hardening/actions/workflows/verify.yml/badge.svg" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c6f24e?labelColor=0b0e11" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/node-%3E%3D20-c6f24e?labelColor=0b0e11" alt="Node 20 or newer">
+  <a href="https://webwrightlabs.com"><img src="https://img.shields.io/badge/by-Webwright%20Labs-c6f24e?labelColor=0b0e11" alt="Built at Webwright Labs"></a>
+</p>
+
 # WordPress Security Hardening
+
+**What it is.** Drop-in must-use plugins for headers, XML-RPC and login hardening, and a header check you can point at any live site.<br>
+**Who it is for.** WordPress site owners, agencies and hosts who want hardening they can read, test and trust.<br>
+**Try it.** `bash scripts/check-headers.sh https://your-site.com`
+
+<p align="center">
+  <img src=".github/assets/demo.png" alt="Terminal output of the header judge on a typical default WordPress response: five required security headers missing, and the version and XML-RPC disclosures it leaks." width="100%">
+</p>
+
 
 Drop-in must-use plugins, a live header check, and the reasoning for the
 decisions that are not a code change.
